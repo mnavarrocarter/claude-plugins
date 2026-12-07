@@ -46,11 +46,16 @@ is fixed (see [The protocol](#the-protocol)).
 ## Install
 
 ```sh
-claude plugin marketplace add ~/Workspace/mnavarrocarter/claude-obsidian
+claude plugin marketplace add mnavarrocarter/claude-obsidian
 claude plugin install obsidian@claude-obsidian
 ```
 
-Or, inside Claude Code, `/plugin marketplace add <path>` and `/plugin install obsidian@claude-obsidian`.
+Or, inside Claude Code, `/plugin marketplace add mnavarrocarter/claude-obsidian` and
+`/plugin install obsidian@claude-obsidian`. To work on the plugin, add the marketplace from your clone's folder
+instead.
+
+Then tell Claude which vault to use for your project, in its `CLAUDE.md` or `AGENTS.md`, for example:
+"Our handbook is the `Handbook` Obsidian vault." Without that, Claude asks.
 
 ## Tools
 
@@ -116,3 +121,7 @@ npm run build   # bundle to dist/server.js
 
 `dist/server.js` is committed, because the plugin runs it as installed, without `npm install`. Rebuild and commit
 it with every change to `src/`.
+
+## License
+
+[MIT](LICENSE)
