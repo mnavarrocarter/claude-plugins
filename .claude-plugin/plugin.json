@@ -1,0 +1,15 @@
+{
+  "name": "obsidian",
+  "version": "0.1.0",
+  "description": "Read and write the Obsidian vault through the running app's CLI socket: notes, search, links, properties, tasks and the daily note.",
+  "author": {
+    "name": "Matias Navarro-Carter"
+  },
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "notes",
+    "vault",
+    "mcp"
+  ]
+}

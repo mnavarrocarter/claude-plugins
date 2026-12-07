@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-obsidian",
+  "description": "Claude Code plugin for working in Obsidian vaults through the running app.",
+  "owner": {
+    "name": "Matias Navarro-Carter"
+  },
+  "plugins": [
+    {
+      "name": "obsidian",
+      "description": "Read and write the Obsidian vault through the running app's CLI socket.",
+      "source": "./"
+    }
+  ]
+}
