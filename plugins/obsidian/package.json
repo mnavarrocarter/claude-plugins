@@ -1,5 +1,5 @@
 {
-  "name": "claude-obsidian",
+  "name": "claude-plugin-obsidian",
   "version": "0.1.0",
   "private": true,
   "description": "Claude Code plugin: MCP tools for the running Obsidian app, over its CLI socket.",

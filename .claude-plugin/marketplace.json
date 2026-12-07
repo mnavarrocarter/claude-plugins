@@ -1,15 +1,17 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "claude-obsidian",
-  "description": "Claude Code plugin for working in Obsidian vaults through the running app.",
+  "name": "mnavarrocarter",
+  "description": "Matias Navarro-Carter's Claude Code plugins.",
   "owner": {
     "name": "Matias Navarro-Carter"
   },
   "plugins": [
     {
       "name": "obsidian",
-      "description": "Read and write the Obsidian vault through the running app's CLI socket.",
-      "source": "./"
+      "description": "Read and write Obsidian vaults through the running app's CLI socket: notes, search, links, properties, tasks and the daily note.",
+      "source": "./plugins/obsidian",
+      "category": "productivity",
+      "keywords": ["obsidian", "notes", "vault", "mcp"]
     }
   ]
 }
